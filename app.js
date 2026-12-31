@@ -51,9 +51,9 @@ $("#checkout-form").onsubmit=async e=>{
  const f=new FormData(e.currentTarget);const order={customer_name:f.get("customer_name"),phone:f.get("phone"),order_type:f.get("order_type"),table_no:f.get("table_no"),note:f.get("note"),items:menu.filter(x=>cart[x.id]).map(x=>({id:x.id,name:x.name,price:Number(x.price),quantity:cart[x.id]})),subtotal:t.subtotal,discount:t.discount,total:t.total,status:"New"};
  const msg=$("#checkout-message");msg.textContent="Sending your order…";
  if(!db){msg.textContent="Demo mode: connect Supabase to receive real orders. Your sample order was not sent.";return}
- const {data,error}=await db.from("orders").insert(order).select("id").single();
- if(error){msg.textContent="Could not place order. Please try again or contact the cafe.";return}
- msg.textContent=`Order received! Your order number is ${String(data.id).slice(0,8).toUpperCase()}. Please pay at the counter using the cafe QR.`;
+ const {error}=await db.from("orders").insert(order);
+ if(error){console.error("Order insert failed:",error);msg.textContent="Order failed: "+error.message;return}
+ msg.textContent="Order received successfully! Please pay at the counter using the cafe QR."; 
  cart={};renderCart();e.currentTarget.reset();
 };
 (async()=>{await loadData();renderFilters();renderMenu();renderCart();$("#year").textContent=new Date().getFullYear();if("serviceWorker"in navigator)navigator.serviceWorker.register("./sw.js").catch(()=>{});})();
