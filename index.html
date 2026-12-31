@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#21150f">
+  <title>Apna Cafe — A place for chai lovers & foodies</title>
+  <meta name="description" content="Apna Cafe — chai, coffee and good food. Explore the menu and order online.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="grain"></div>
+  <header class="topbar">
+    <a class="brand" href="#home"><span class="brand-mark">A</span><span>APNA <em>CAFE</em><small>CHAI • COFFEE • COMFORT</small></span></a>
+    <nav><a href="#story">Our story</a><a href="#menu">Menu</a><a href="#visit">Visit us</a></nav>
+    <div class="nav-actions"><button class="icon-btn" id="cart-open" aria-label="Open cart">Bag <b id="cart-count">0</b></button><a class="admin-link" href="admin.html">Admin ↗</a></div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-line"></span> YOUR EVERYDAY HAPPY PLACE</div>
+        <h1>Good chai.<br><i>Great</i> company.</h1>
+        <p class="hero-sub">A place for chai lovers & foodies.</p>
+        <p class="hero-text">Slow down, take a sip, and make a little room for something delicious. Your favourite corner is waiting.</p>
+        <div class="hero-buttons"><a class="btn btn-primary" href="#menu">Explore the menu <span>↗</span></a><a class="text-link" href="#story">Discover our vibe <span>↓</span></a></div>
+        <div class="hero-note"><span class="live-dot"></span> BREWED FRESH. SERVED WITH LOVE.</div>
+      </div>
+      <div class="hero-art" aria-label="Illustration of a steaming cup of chai">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="steam steam-one"></div><div class="steam steam-two"></div><div class="steam steam-three"></div>
+        <div class="cup-shadow"></div><div class="cup"><div class="cup-rim"></div><div class="chai"></div><div class="cup-logo">APNA<br><small>CAFE</small></div></div><div class="cup-handle"></div>
+        <div class="art-label label-top">MADE WITH<br>WARMTH <span>✳</span></div><div class="art-label label-bottom">A LITTLE CUP<br>OF HAPPINESS</div>
+        <div class="bean bean-one">✦</div><div class="bean bean-two">✳</div>
+      </div>
+      <div class="hero-bottom"><span>KANPUR • INDIA</span><span>SCROLL TO SIP <b>↓</b></span><span>EST. WITH LOVE</span></div>
+    </section>
+
+    <section class="ticker"><div>CHAI TIME IS <i>ME TIME</i> ✳ FRESHLY BREWED ✳ MADE FOR GOOD MOODS ✳ CHAI TIME IS <i>ME TIME</i> ✳</div></section>
+
+    <section class="story section-wrap" id="story">
+      <div class="section-kicker">01 / THE APNA FEELING</div>
+      <div class="story-grid"><h2>Not just a cafe.<br><i>Your kind of place.</i></h2><div><p>From that first comforting sip of chai to the last bite of your favourite snack, Apna Cafe is all about simple joys, familiar flavours and moments worth sharing.</p><p class="muted">Come as you are. Stay for one more cup.</p></div></div>
+      <div class="story-stats"><div><b>01</b><span>FRESHLY MADE</span></div><div><b>∞</b><span>GOOD CONVERSATIONS</span></div><div><b>100%</b><span>APNA FEELING</span></div></div>
+    </section>
+
+    <section class="menu-section" id="menu">
+      <div class="section-wrap">
+        <div class="menu-heading"><div><div class="section-kicker">02 / SOMETHING DELICIOUS</div><h2>Made to be <i>loved.</i></h2></div><p>Pick your mood. We’ll take care of the flavour.</p></div>
+        <div class="menu-tools"><div class="filters" id="category-filters"></div><span class="menu-hint">Prices in INR · Inclusive of applicable taxes</span></div>
+        <div class="menu-grid" id="menu-grid"><div class="loading">Brewing the menu…</div></div>
+      </div>
+    </section>
+
+    <section class="order-band"><div class="section-wrap order-band-inner"><div><div class="section-kicker">GOOD FOOD, NO WAIT</div><h2>Your table.<br><i>Your favourites.</i></h2></div><div><p>Scan the cafe QR, build your order and send it straight to our counter. Dine-in or takeaway — easy does it.</p><a class="btn btn-light" href="#menu">Order something lovely ↗</a></div></div></section>
+
+    <section class="visit section-wrap" id="visit"><div class="section-kicker">03 / COME SAY HELLO</div><div class="visit-grid"><h2>See you<br><i>over chai.</i></h2><div><p>We’re saving you a seat and keeping the kettle warm.</p><p class="muted">Kanpur, Uttar Pradesh</p><a class="text-link" href="https://maps.google.com/?q=Kanpur" target="_blank" rel="noreferrer">Find us on the map ↗</a></div></div></section>
+  </main>
+
+  <footer><a class="brand" href="#home"><span class="brand-mark">A</span><span>APNA <em>CAFE</em><small>CHAI • COFFEE • COMFORT</small></span></a><span>A place for chai lovers & foodies.</span><span>© <span id="year"></span> APNA CAFE</span></footer>
+
+  <div class="cart-overlay" id="cart-overlay"></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Your order">
+    <div class="drawer-head"><div><span class="section-kicker">YOUR LITTLE FEAST</span><h3>Your order</h3></div><button class="close-btn" id="cart-close" aria-label="Close cart">×</button></div>
+    <div id="cart-items" class="cart-items"><p class="muted">Your bag is waiting for something delicious.</p></div>
+    <div class="cart-summary"><div><span>Subtotal</span><b id="subtotal">₹0</b></div><div><span id="discount-label">Discount</span><b id="discount-value">−₹0</b></div><div class="total"><span>Total</span><b id="total">₹0</b></div></div>
+    <form id="checkout-form" class="checkout-form">
+      <label>Your name<input name="customer_name" required maxlength="60" placeholder="Enter your name"></label>
+      <label>Mobile number<input name="phone" required inputmode="numeric" pattern="[0-9]{10}" placeholder="10-digit mobile number"></label>
+      <label>Order type<select name="order_type"><option value="Dine-in">Dine-in</option><option value="Takeaway">Takeaway</option></select></label>
+      <label>Table number (if dining in)<input name="table_no" maxlength="12" placeholder="Optional"></label>
+      <label>Note for the cafe<textarea name="note" rows="2" maxlength="250" placeholder="Less sugar, extra hot…"></textarea></label>
+      <button class="btn btn-primary full" type="submit">Place order · <span id="checkout-total">₹0</span></button>
+      <p class="tiny muted">Payment is made directly using the cafe’s displayed QR. No online payment is collected here.</p>
+      <div id="checkout-message" class="form-message" role="status"></div>
+    </form>
+  </aside>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
